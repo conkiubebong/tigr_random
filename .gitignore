@@ -6,3 +6,4 @@ __tgcache__/
 out/
 tests/golden_src/rust/target/
 *.elf
+modules/
